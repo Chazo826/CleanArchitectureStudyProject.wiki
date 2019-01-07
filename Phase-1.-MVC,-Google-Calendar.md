@@ -11,7 +11,7 @@ val credential = GoogleAccountCredential
                 .usingOAuth2(context, Arrays.asList(CalendarScopes.CALENDAR))
                 .setBackOff(ExponentialBackOff())
 ```
-AccountCredential이 필요하다.
+Google Calendar Api의 라이브러리를 사용하려면 AccountCredential이 필요하다.
 
 ```kotlin
 credential.selectedAccoutName = name
