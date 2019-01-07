@@ -5,3 +5,19 @@ MVC 패턴으로 Google Calendar Api를 연동하고 일정들을 TextView로 �
 3. 선택한 캘린더의 일정들을 가져온다.
 4. TextView에 전부 뿌려준다.
 
+# Google Auth
+```kotlin
+val credential = GoogleAccountCredential
+                .usingOAuth2(context, Arrays.asList(CalendarScopes.CALENDAR))
+                .setBackOff(ExponentialBackOff())
+```
+AccountCredential이 필요하다.
+
+```kotlin
+credential.selectedAccoutName = name
+```
+그 후 Name을 설정해주어야 한다. 설정된 Name이 없다면 
+```kotlin
+startActivityForResult(credential.newChooseAccountIntent(), RC_ACCOUNT_PICKER)
+```
+위 코드를 통해 google 계정을 받아올 수 있다.
