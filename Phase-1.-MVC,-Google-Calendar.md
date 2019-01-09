@@ -9,6 +9,12 @@ MVC 패턴으로 Google Calendar Api를 연동하고 일정들을 TextView로 �
 Model - Google Calendar Api  
 View, Controller - Auth, Calendar List, Calendar
 
+# 사용 라이브러리
+* dagger2
+* AAC navagation
+* jetpack
+* rxJava
+
 # Google Auth
 ```kotlin
 val credential = GoogleAccountCredential
