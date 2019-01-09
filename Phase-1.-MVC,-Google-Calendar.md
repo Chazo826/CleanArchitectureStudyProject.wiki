@@ -10,10 +10,10 @@ Model - Google Calendar Api
 View, Controller - Auth, Calendar List, Calendar
 
 # 사용 라이브러리
-* dagger2
+* Dagger2
 * AAC navagation
-* jetpack
-* rxJava
+* Jetpack
+* RxJava
 
 # Google Auth
 ```kotlin
