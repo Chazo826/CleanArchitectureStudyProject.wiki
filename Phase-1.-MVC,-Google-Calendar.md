@@ -6,7 +6,7 @@ MVC 패턴으로 Google Calendar Api를 연동하고 일정들을 TextView로 �
 4. TextView에 전부 뿌려준다.
 
 # 구조
-Model - Google Calendar Api
+Model - Google Calendar Api  
 View, Controller - Auth, Calendar List, Calendar
 
 # Google Auth
